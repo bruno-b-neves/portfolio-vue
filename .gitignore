@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.ssr/
+.npm-cache/
+.DS_Store
+.env
+*.zip
+.asset-tools/
+.netlify-tools/
+.netlify/
