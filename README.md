@@ -1,5 +1,7 @@
 # Bruno Neves · Portfólio Frontend
 
+**[Ver portfólio publicado](https://bruno-neves-frontend.netlify.app/)**
+
 Portfólio profissional em **Vue 3, Vite, Bootstrap 5 e JavaScript**, com foco em conteúdo objetivo, experiência mobile e descoberta por mecanismos de busca.
 
 Apresenta minha trajetória no CPV Grupo Educacional, projetos profissionais e de estudo, formação, contatos e um currículo com impressão em PDF pelo navegador.
