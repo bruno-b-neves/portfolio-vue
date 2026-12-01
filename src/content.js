@@ -10,8 +10,8 @@ export const projects = [
     slug: 'cpv', title: 'CPV Grupo Educacional', short: 'Um frontend. Duas evoluções.',
     category: 'Experiência profissional', filter: 'profissional', tags: ['Vue.js', 'Nuxt', 'JavaScript', 'Bootstrap'],
     description: 'Do WordPress ao Vue 3: minha atuação na construção e modernização do frontend institucional.',
-    summary: 'Responsável pelo frontend institucional desde 2023, participei da migração do WordPress para Vue.js 2 e da evolução para Vue.js 3 e Nuxt.',
-    role: 'Desenvolvimento frontend', period: '2023 — atual', kind: 'Experiência no CPV',
+    summary: 'Atuo no desenvolvimento frontend do CPV desde julho de 2022, com participação na migração do WordPress para Vue.js 2 e na evolução para Vue.js 3 e Nuxt.',
+    role: 'Desenvolvimento frontend', period: 'jul/2022 — atual', kind: 'Experiência no CPV',
     problem: 'Evoluir as interfaces institucionais em WordPress para uma aplicação com componentes reutilizáveis e, depois, modernizar a base em Vue 2 e Vue CLI.',
     approach: [
       ['Uma base de componentes', 'Desenvolvimento do frontend em Vue.js 2, com Vue Router para navegação, Vuex para estado e BootstrapVue para os layouts.'],
